@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Крафтова Бургерна - Контакти</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <h1>🍔 Burger Hub</h1>
+            <nav>
+                <a href="index.html">Головна</a>
+                <a href="menu.html">Меню</a>
+                <a href="contact.html" class="active">Контакти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Зв'яжіться з нами!</h2>
+        
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h3>Наші координати</h3>
+                <p><strong>📍 Адреса:</strong> вул. Політехнічна, 12</p>
+                <p><strong>📞 Телефон:</strong> +38 (099) 111-22-33</p>
+                <p><strong>🕒 Години роботи:</strong> 10:00 - 22:00 (без вихідних)</p>
+            </div>
+
+            <div class="contact-form-container">
+                <h3>Забронювати столик</h3>
+                <form action="#" class="contact-form">
+                    <label for="name">Ваше ім'я:</label>
+                    <input type="text" id="name" name="name" placeholder="Наприклад, Олександр" required>
+
+                    <label for="phone">Номер телефону:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+38 (000) 000-00-00" required>
+                    <label for="table">Номер столика:</label>
+                    <input type="number" id="table" name="table" placeholder="1-20" min="1" max="20" required>
+
+                    <label for="message">Коментар (необов'язково):</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Наприклад, столик біля вікна"></textarea>
+
+                    <button type="submit" class="btn">Відправити заявку</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Burger Hub.</p>
+        </div>
+    </footer>
+</body>
+</html>
